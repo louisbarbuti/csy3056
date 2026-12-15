@@ -21,9 +21,11 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
+        working-directory: csy3056-as1-scaffold
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt pytest
 
       - name: Run automated tests
+        working-directory: csy3056-as1-scaffold
         run: python -m pytest -v
